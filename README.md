@@ -21,13 +21,20 @@ Feel free to **contribute** / **star** / **fork** / **pull request**. Any **reco
 --------------------
 
 ## About
-> 
+> Impulse triggers are dedicated vibration motors built directly into the left and right triggers (LT and RT) of modern Xbox controllers, introduced with the Xbox One gamepad. Alongside the two main grip motors, these four independent rumble motors give players localized tactile feedback right at their fingertips.
 >
-> Wiki Link: []()
+> Wiki Link: [Xbox Wireless Controller — PCGamingWiki](https://www.pcgamingwiki.com/wiki/Controller:Xbox_Wireless_Controller)
 
 ### How They Work
+Unlike standard controller rumble that shakes the entire shell, impulse triggers send targeted vibrations to each trigger independently:
+- **Braking and Acceleration**: Feel tire lockup or ABS pulsing in the left trigger while sensing wheelspin in the right trigger during racing games.
+- **Weapon Recoil**: Experience rapid, localized pulses in the firing trigger that match a weapon's rate of fire.
+- **Environmental Cues**: Notice subtle directional feedback from explosions, impacts, or surface changes.
 
 ### Key Benefits
+- **Directional Feedback**: Separate left and right motors communicate which side of your character or vehicle is reacting.
+- **Granular Immersion**: High-frequency trigger pulses deliver subtle sensations without overpowering the main grip motors.
+- **Broad Hardware Support**: Supported across official Xbox One/Series gamepads and licensed third-party controllers (such as 8BitDo, GameSir, and Asus ROG models).
 
 --------------------
 
@@ -39,26 +46,38 @@ Feel free to **contribute** / **star** / **fork** / **pull request**. Any **reco
 
 ## Tools
 #### Free
-- [PadForge](https://github.com/hifihedgehog/PadForge) - 
-- [Steam Input](https://partner.steamgames.com/doc/features/steam_controller) - 
+- [PadForge](https://github.com/hifihedgehog/PadForge) - Input remapper that supports Xbox trigger motor output and audio-to-rumble routing.
+- [Steam Input](https://partner.steamgames.com/doc/features/steam_controller) - Enables impulse trigger support via Windows.Gaming.Input when the Xbox Extended Feature Support driver is installed.
+- [X1nput](https://github.com/araghon007/X1nput) - XInput hook that translates standard controller vibrations into trigger rumble for older games.
+- [Special K](https://github.com/SpecialKO/SpecialK) - Converts native impulse trigger signals into DualSense adaptive trigger vibrations.
+
 #### Premium
-- [reWASD](https://rewasd.com) - 
+- [reWASD](https://www.rewasd.com/) - Controller mapper with impulse trigger support and customizable vibration profiles for supported gamepads.
 
 --------------------
 
 ## API
+- [Windows.Gaming.Input (WGI)](https://learn.microsoft.com/en-us/uwp/api/windows.gaming.input.gamepadvibration) - Official WinRT API exposing `LeftTrigger` and `RightTrigger` motor values.
+- [Microsoft GameInput](https://learn.microsoft.com/en-us/uwp/api/windows.gaming.input) - Modern Microsoft input API supporting independent trigger vibration across PC and Xbox.
+- [SDL Gamepad API](https://github.com/libsdl-org/SDL) - Cross-platform C library supporting Xbox impulse triggers via HIDAPI.
 
 --------------------
 
 ## Mods
+- [A7-Impulse](https://github.com/Akeyroid7/a7-impulse) - Assetto Corsa Lua mod that drives Xbox impulse triggers using tire slip telemetry.
+- [TriggerBridge (BeamNG)](https://github.com/Naykitin/xbox-impulse-triggers-beamng) - Translates BeamNG.drive wheel slip and ABS/TC data into independent trigger rumble.
+- [Ally-Impulse](https://github.com/naturale0/Ally-Impulse) - Decky Loader plugin adding impulse trigger support on SteamOS.
 
 --------------------
 
 ## Demo
+- [SDL Impulse Trigger Test](https://github.com/libsdl-org/SDL/issues/4859) - Minimal C++ snippet demonstrating trigger rumble via `Windows.Gaming.Input` and SDL.
 
 --------------------
 
 ## Information
+- [PCGamingWiki: Impulse Triggers](https://www.pcgamingwiki.com/wiki/List_of_games_that_support_Xbox_One_impulse_triggers) - Hardware compatibility notes, polling rate limits (250–500 Hz), and full game table.
+- [GameInput Hardware Interfaces](https://learn.microsoft.com/en-us/gaming/gdk/docs/features/common/input/hardware/input-hardware-interfaces) - Official documentation on Game Input Protocol (GIP) and device mappings.
 
 --------------------
 
