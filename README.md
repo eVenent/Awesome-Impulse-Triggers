@@ -70,11 +70,8 @@ Unlike standard controller rumble that shakes the entire shell, impulse triggers
 --------------------
 
 ## Mods
-- [A7-Impulse](https://github.com/Akeyroid7/a7-impulse) - Assetto Corsa Lua mod that drives Xbox impulse triggers using tire slip telemetry.
-- [TriggerBridge (BeamNG)](https://github.com/Naykitin/xbox-impulse-triggers-beamng) - Translates BeamNG.drive wheel slip and ABS/TC data into independent trigger rumble.
-- [Ally-Impulse](https://github.com/naturale0/Ally-Impulse) - Decky Loader plugin adding impulse trigger support on SteamOS.
-- [EAWRC_Trigger_Haptics](https://github.com/henry-flynn/EAWRC_Trigger_Haptics) - Out-of-process UDP telemetry engine using Windows GameInput to drive Xbox impulse triggers and 4-motor haptics in *EA Sports WRC*.
 - [Rumblify ModKit](https://github.com/lunati228/Rumblify-ModKit) - Multi-language modding SDK (Python, C#, C++, Lua) for sending custom trigger and haptic events to the Rumblify app on Xbox, DualSense, and Flydigi controllers.
+- [Ally-Impulse](https://github.com/naturale0/Ally-Impulse) - Decky Loader plugin adding impulse trigger support on SteamOS.
 
 --------------------
 
