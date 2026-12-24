@@ -39,7 +39,8 @@ Unlike standard controller rumble that shakes the entire shell, impulse triggers
 --------------------
 
 ## Supported Games:
-
+* [Forza Horizon 4 (Steam)](https://community.pcgamingwiki.com/files/file/3874-forza-horizon-4-steam-version-gamepad-trigger-rumble/)
+  
 » [List of games that support Xbox One impulse triggers](https://www.pcgamingwiki.com/wiki/List_of_games_that_support_Xbox_One_impulse_triggers#google_vignette)
 
 --------------------
