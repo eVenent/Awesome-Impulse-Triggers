@@ -39,8 +39,10 @@ Unlike standard controller rumble that shakes the entire shell, impulse triggers
 --------------------
 
 ## Supported Games:
+* [Assetto Corsa](https://github.com/Akeyroid7/a7-impulse)
 * [Forza Horizon 4 (Steam)](https://community.pcgamingwiki.com/files/file/3874-forza-horizon-4-steam-version-gamepad-trigger-rumble/)
-  
+* [Grand Theft Auto V](https://github.com/MestreWalla/GTAV-Real-Impulse-Triggers-MOD/)
+
 » [List of games that support Xbox One impulse triggers](https://www.pcgamingwiki.com/wiki/List_of_games_that_support_Xbox_One_impulse_triggers#google_vignette)
 
 --------------------
@@ -75,7 +77,7 @@ Unlike standard controller rumble that shakes the entire shell, impulse triggers
 - [SDL testcontroller](https://github.com/libsdl-org/SDL/blob/main/test/testcontroller.c) - Official SDL test tool that demonstrates trigger rumble via `SDL_RumbleGamepadTriggers`.
 - [GamepadVibration (WGI Guide)](https://learn.microsoft.com/en-us/windows/uwp/gaming/gamepad-and-vibration#vibration-and-impulse-triggers-overview) - Official Microsoft code examples for driving `LeftTrigger` and `RightTrigger` motors with `Windows.Gaming.Input`.
 - [Deadzone](https://github.com/hammadxcm/playstation-controller-tester) - Browser-based gamepad tester with live impulse trigger feedback.
-- 
+
 --------------------
 
 ## Information
