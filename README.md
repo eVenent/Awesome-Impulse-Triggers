@@ -40,6 +40,7 @@ Unlike standard controller rumble that shakes the entire shell, impulse triggers
 
 ## Supported Games:
 * [Assetto Corsa](https://github.com/Akeyroid7/a7-impulse)
+* [BeamNG.drive](https://github.com/Naykitin/xbox-impulse-triggers-beamng)
 * [Forza Horizon 4 (Steam)](https://community.pcgamingwiki.com/files/file/3874-forza-horizon-4-steam-version-gamepad-trigger-rumble/)
 * [Grand Theft Auto V](https://github.com/MestreWalla/GTAV-Real-Impulse-Triggers-MOD/)
 
