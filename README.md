@@ -72,8 +72,9 @@ Unlike standard controller rumble that shakes the entire shell, impulse triggers
 
 ## Demo
 - [SDL testcontroller](https://github.com/libsdl-org/SDL/blob/main/test/testcontroller.c) - Official SDL test tool that demonstrates trigger rumble via `SDL_RumbleGamepadTriggers`.
-- [GamepadVibration (WGI Guide)](https://learn.microsoft.com/en-us/windows/uwp/gaming/gamepad-and-vibration) - Official Microsoft code examples for driving `LeftTrigger` and `RightTrigger` motors with `Windows.Gaming.Input`.
+- [GamepadVibration (WGI Guide)](https://learn.microsoft.com/en-us/windows/uwp/gaming/gamepad-and-vibration#vibration-and-impulse-triggers-overview) - Official Microsoft code examples for driving `LeftTrigger` and `RightTrigger` motors with `Windows.Gaming.Input`.
 - [Deadzone](https://github.com/hammadxcm/playstation-controller-tester) - Browser-based gamepad tester with live impulse trigger feedback.
+- 
 --------------------
 
 ## Information
