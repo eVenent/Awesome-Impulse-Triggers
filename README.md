@@ -41,6 +41,7 @@ Unlike standard controller rumble that shakes the entire shell, impulse triggers
 ## Supported Games:
 * [Assetto Corsa](https://github.com/Akeyroid7/a7-impulse)
 * [BeamNG.drive](https://github.com/Naykitin/xbox-impulse-triggers-beamng)
+* [EA Sports WRC](https://github.com/henry-flynn/EAWRC_Trigger_Haptics)
 * [Forza Horizon 4 (Steam)](https://community.pcgamingwiki.com/files/file/3874-forza-horizon-4-steam-version-gamepad-trigger-rumble/)
 * [Grand Theft Auto V](https://github.com/MestreWalla/GTAV-Real-Impulse-Triggers-MOD/)
 
@@ -64,6 +65,7 @@ Unlike standard controller rumble that shakes the entire shell, impulse triggers
 - [Windows.Gaming.Input (WGI)](https://learn.microsoft.com/en-us/uwp/api/windows.gaming.input.gamepadvibration) - Official WinRT API exposing `LeftTrigger` and `RightTrigger` motor values.
 - [Microsoft GameInput](https://learn.microsoft.com/en-us/uwp/api/windows.gaming.input) - Modern Microsoft input API supporting independent trigger vibration across PC and Xbox.
 - [SDL Gamepad API](https://github.com/libsdl-org/SDL) - Cross-platform C library supporting Xbox impulse triggers via HIDAPI.
+- [XGameInput](https://github.com/xan105/XGameInput) - Modern gamepad API built on top of SDL3 with an XInput-inspired C/C++ syntax that exposes Xbox impulse trigger motors (`LeftTriggerSpeed` / `RightTriggerSpeed`).
 
 --------------------
 
@@ -71,6 +73,8 @@ Unlike standard controller rumble that shakes the entire shell, impulse triggers
 - [A7-Impulse](https://github.com/Akeyroid7/a7-impulse) - Assetto Corsa Lua mod that drives Xbox impulse triggers using tire slip telemetry.
 - [TriggerBridge (BeamNG)](https://github.com/Naykitin/xbox-impulse-triggers-beamng) - Translates BeamNG.drive wheel slip and ABS/TC data into independent trigger rumble.
 - [Ally-Impulse](https://github.com/naturale0/Ally-Impulse) - Decky Loader plugin adding impulse trigger support on SteamOS.
+- [EAWRC_Trigger_Haptics](https://github.com/henry-flynn/EAWRC_Trigger_Haptics) - Out-of-process UDP telemetry engine using Windows GameInput to drive Xbox impulse triggers and 4-motor haptics in *EA Sports WRC*.
+- [Rumblify ModKit](https://github.com/lunati228/Rumblify-ModKit) - Multi-language modding SDK (Python, C#, C++, Lua) for sending custom trigger and haptic events to the Rumblify app on Xbox, DualSense, and Flydigi controllers.
 
 --------------------
 
